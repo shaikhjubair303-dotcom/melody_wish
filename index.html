@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A special surprise website for Melody">
+    <meta name="author" content="Shaikh Jubair">
+    <title>For You, Melody 🌸</title>
+
+    <!-- Preconnecting to Google Fonts for faster load -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Importing beautiful fonts for Melody -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Montserrat:wght@300;400;600&family=Pacifico&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- External Stylesheet connection (We will write this in Step 4, 5, 6) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="melody-theme">
+
+    <!-- ==========================================
+         BACKGROUND DECORATIONS & FLOATING ELEMENTS
+         ========================================== -->
+    <!-- Creating floating hearts and stars in the background for a magical feel -->
+    <div class="background-decorations" id="bg-decor">
+        <!-- We are adding multiple elements to create a dense particle effect -->
+        <div class="floating-item heart-1"><i class="fa-solid fa-heart"></i></div>
+        <div class="floating-item heart-2"><i class="fa-solid fa-heart"></i></div>
+        <div class="floating-item heart-3"><i class="fa-solid fa-heart"></i></div>
+        <div class="floating-item heart-4"><i class="fa-solid fa-heart"></i></div>
+        <div class="floating-item heart-5"><i class="fa-solid fa-heart"></i></div>
+        <div class="floating-item heart-6"><i class="fa-solid fa-heart"></i></div>
+        <div class="floating-item heart-7"><i class="fa-solid fa-heart"></i></div>
+        <div class="floating-item heart-8"><i class="fa-solid fa-heart"></i></div>
+        <div class="floating-item heart-9"><i class="fa-solid fa-heart"></i></div>
+        <div class="floating-item heart-10"><i class="fa-solid fa-heart"></i></div>
+        
+        <div class="floating-item star-1"><i class="fa-solid fa-star"></i></div>
+        <div class="floating-item star-2"><i class="fa-solid fa-star"></i></div>
+        <div class="floating-item star-3"><i class="fa-solid fa-star"></i></div>
+        <div class="floating-item star-4"><i class="fa-solid fa-star"></i></div>
+        <div class="floating-item star-5"><i class="fa-solid fa-star"></i></div>
+        <div class="floating-item star-6"><i class="fa-solid fa-star"></i></div>
+        <div class="floating-item star-7"><i class="fa-solid fa-star"></i></div>
+        <div class="floating-item star-8"><i class="fa-solid fa-star"></i></div>
+        <div class="floating-item star-9"><i class="fa-solid fa-star"></i></div>
+        <div class="floating-item star-10"><i class="fa-solid fa-star"></i></div>
+
+        <div class="floating-item flower-1"><i class="fa-solid fa-fan"></i></div>
+        <div class="floating-item flower-2"><i class="fa-solid fa-fan"></i></div>
+        <div class="floating-item flower-3"><i class="fa-solid fa-fan"></i></div>
+        <div class="floating-item flower-4"><i class="fa-solid fa-fan"></i></div>
+        <div class="floating-item flower-5"><i class="fa-solid fa-fan"></i></div>
+        
+        <!-- Light Orbs for glowing effect -->
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="orb orb-4"></div>
+        <div class="orb orb-5"></div>
+    </div>
+
+    <!-- ==========================================
+         TOP NAVIGATION / HEADER
+         ========================================== -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-text">M & J</span>
+                <i class="fa-solid fa-music logo-icon"></i>
+            </div>
+            <ul class="nav-links">
+                <li class="nav-item">
+                    <a href="#welcome" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#music-box" class="nav-link">Music</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery" class="nav-link">Memories</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#message" class="nav-link">For You</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ==========================================
+         MAIN CONTENT AREA
+         ========================================== -->
+    <main class="main-container" id="main-content">
+
+        <!-- ==========================================
+             SECTION 1: WELCOME HERO AREA
+             ========================================== -->
+        <section id="welcome" class="hero-section">
+            
+            <!-- Beautiful Inline SVG Wave Background for Hero Section -->
+            <div class="hero-svg-bg">
+                <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg">
+                    <path fill="rgba(255, 182, 193, 0.3)" fill-opacity="1" d="M0,192L48,197.3C96,203,192,213,288,229.3C384,245,480,267,576,250.7C672,235,768,181,864,165.3C960,149,1056,171,1152,181.3C1248,192,1344,192,1392,192L1440,192L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"></path>
+                    <path fill="rgba(255, 105, 180, 0.2)" fill-opacity="1" d="M0,64L48,85.3C96,107,192,149,288,149.3C384,149,480,107,576,101.3C672,96,768,128,864,154.7C960,181,1056,203,1152,192C1248,181,1344,139,1392,117.3L1440,96L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"></path>
+                </svg>
+            </div>
+
+            <div class="hero-content">
+                <div class="glass-container">
+                    <div class="greeting-box">
+                        <h2 class="sub-greeting">Hey there,</h2>
+                        <h1 class="main-title typing-effect">Beautiful Melody <span class="sparkle">✨</span></h1>
+                    </div>
+                    
+                    <div class="message-preview">
+                        <p class="intro-text">
+                            I heard you were feeling a bit down today... 
+                        </p>
+                        <p class="intro-subtext">
+                            I just wanted to remind you how amazing you are. I made this little corner of the internet just for you, to bring a smile to that pretty face of yours.
+                        </p>
+                    </div>
+
+                    <div class="action-area">
+                        <p class="action-instruction">Ready to smile?</p>
+                        <button id="btn-start-journey" class="btn-primary pulse-anim">
+                            <span class="btn-text">Open Your Surprise</span>
+                            <span class="btn-icon"><i class="fa-solid fa-gift"></i></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="scroll-down">
+                <p>Scroll Down</p>
+                <i class="fa-solid fa-chevron-down bounce"></i>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 2: MUSIC AND MOOD AREA
+             ========================================== -->
+        <section id="music-box" class="music-section hidden-element">
+            <div class="section-heading">
+                <h2 class="section-title">A Little Melody for You</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="music-player-container glass-card">
+                <div class="record-player">
+                    <div class="vinyl-record" id="vinyl">
+                        <div class="record-center">
+                            <!-- Inner label of the vinyl -->
+                            <div class="record-label">
+                                <i class="fa-solid fa-music"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="player-arm" id="arm"></div>
+                </div>
+
+                <div class="music-info">
+                    <h3 class="song-title">Your Favorite Song</h3>
+                    <p class="artist-name">Played with ❤️</p>
+                    
+                    <!-- Audio Player HTML5 -->
+                    <div class="custom-audio-player">
+                        <audio id="melody-audio">
+                            <!-- We will add the actual music source in JS step -->
+                            <source src="background-music.mp3" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                        
+                        <div class="player-controls">
+                            <button id="btn-prev" class="ctrl-btn"><i class="fa-solid fa-backward-step"></i></button>
+                            <button id="btn-play" class="ctrl-btn main-ctrl"><i class="fa-solid fa-play"></i></button>
+                            <button id="btn-next" class="ctrl-btn"><i class="fa-solid fa-forward-step"></i></button>
+                        </div>
+                        
+                        <div class="progress-container">
+                            <span class="time-current">0:00</span>
+                            <div class="progress-bar">
+                                <div class="progress" id="song-progress"></div>
+                            </div>
+                            <span class="time-total">3:45</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Complex decorative SVG divider -->
+            <div class="divider-svg">
+                <svg width="100%" height="50" viewBox="0 0 100 50" preserveAspectRatio="none">
+                    <path d="M0,25 Q25,0 50,25 T100,25 L100,50 L0,50 Z" fill="#ffccd5" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 3: THE REASON YOU ARE SPECIAL
+             ========================================== -->
+        <section id="special-reasons" class="reasons-section hidden-element">
+            <div class="container">
+                <h2 class="section-title centered">Why You Are Amazing</h2>
+                
+                <div class="reasons-grid">
+                    <!-- Reason Card 1 -->
+                    <div class="reason-card">
+                        <div class="reason-icon">
+                            <i class="fa-solid fa-face-smile-beam"></i>
+                        </div>
+                        <h3 class="reason-title">Your Smile</h3>
+                        <p class="reason-desc">Your smile is literally the brightest thing. It can light up any dark room and definitely lights up my day.</p>
+                    </div>
+
+                    <!-- Reason Card 2 -->
+                    <div class="reason-card">
+                        <div class="reason-icon">
+                            <i class="fa-solid fa-heart-circle-check"></i>
+                        </div>
+                        <h3 class="reason-title">Your Kind Heart</h3>
+                        <p class="reason-desc">The way you care about others and your gentle nature makes you so incredibly unique and special.</p>
+                    </div>
+
+                    <!-- Reason Card 3 -->
+                    <div class="reason-card">
+                        <div class="reason-icon">
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h3 class="reason-title">Just Being You</h3>
+                        <p class="reason-desc">You don't have to try hard. Just being yourself—Melody—is more than enough to make the world better.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       <!-- ==========================================
+             SECTION 4: MEMORIES & PICTURES (THE 3 PHOTOS)
+             ========================================== -->
+        <section id="gallery" class="gallery-section hidden-element">
+            <!-- Top SVG Divider for a beautiful transition -->
+            <div class="gallery-svg-top">
+                <svg viewBox="0 0 1200 120" preserveAspectRatio="none" style="width: 100%; height: 50px;">
+                    <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" fill="#fffafb"></path>
+                </svg>
+            </div>
+
+            <div class="gallery-container">
+                <div class="section-header">
+                    <h2 class="gallery-title">Your Beautiful Moments 📸</h2>
+                    <p class="gallery-subtitle">A few glimpses of the prettiest girl...</p>
+                </div>
+
+                <!-- 3 Pictures Grid -->
+                <div class="polaroid-grid">
+                    
+                    <!-- Picture 1 -->
+                    <div class="polaroid-card" id="pic-1">
+                        <div class="pin">
+                            <div class="pin-head"></div>
+                            <div class="pin-shadow"></div>
+                        </div>
+                        <div class="polaroid-image-container">
+                            <!-- এখানে melody-pic-1.jpg এর জায়গায় তোমার কাছে থাকা প্রথম ছবির লিংক বা নাম দিবে -->
+                            <img src="melody-pic-1.jpg" alt="Melody Picture 1" class="gallery-img">
+                            <div class="image-overlay">
+                                <i class="fa-solid fa-expand viewer-icon"></i>
+                            </div>
+                        </div>
+                        <div class="polaroid-caption">
+                            <p class="caption-text">That beautiful smile ✨</p>
+                            <span class="caption-date">A perfect memory</span>
+                        </div>
+                    </div>
+
+                    <!-- Picture 2 -->
+                    <div class="polaroid-card" id="pic-2">
+                        <div class="pin">
+                            <div class="pin-head"></div>
+                            <div class="pin-shadow"></div>
+                        </div>
+                        <div class="polaroid-image-container">
+                            <!-- এখানে melody-pic-2.jpg এর জায়গায় তোমার কাছে থাকা দ্বিতীয় ছবির লিংক বা নাম দিবে -->
+                            <img src="melody-pic-2.jpg" alt="Melody Picture 2" class="gallery-img">
+                            <div class="image-overlay">
+                                <i class="fa-solid fa-expand viewer-icon"></i>
+                            </div>
+                        </div>
+                        <div class="polaroid-caption">
+                            <p class="caption-text">Simply stunning 🌸</p>
+                            <span class="caption-date">Always shining</span>
+                        </div>
+                    </div>
+
+                    <!-- Picture 3 -->
+                    <div class="polaroid-card" id="pic-3">
+                        <div class="pin">
+                            <div class="pin-head"></div>
+                            <div class="pin-shadow"></div>
+                        </div>
+                        <div class="polaroid-image-container">
+                            <!-- এখানে melody-pic-3.jpg এর জায়গায় তোমার কাছে থাকা তৃতীয় ছবির লিংক বা নাম দিবে -->
+                            <img src="melody-pic-3.jpg" alt="Melody Picture 3" class="gallery-img">
+                            <div class="image-overlay">
+                                <i class="fa-solid fa-expand viewer-icon"></i>
+                            </div>
+                        </div>
+                        <div class="polaroid-caption">
+                            <p class="caption-text">My favorite view ❤️</p>
+                            <span class="caption-date">Precious</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Fullscreen Image Modal (When she clicks on a picture) -->
+            <div id="image-modal" class="modal-container">
+                <span class="close-modal"><i class="fa-solid fa-xmark"></i></span>
+                <div class="modal-content">
+                    <img id="modal-img" src="" alt="Fullscreen view">
+                    <div id="modal-caption" class="modal-caption-text"></div>
+                </div>
+            </div>
+
+            <!-- Bottom SVG Divider -->
+            <div class="gallery-svg-bottom">
+                <svg viewBox="0 0 1200 120" preserveAspectRatio="none" style="width: 100%; height: 50px;">
+                    <path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V3C1132.19,26.09,1055.71,18.48,985.66,92.83Z" fill="#fdf0f3"></path>
+                </svg>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 5: A SPECIAL INTERACTIVE LETTER 
+             ========================================== -->
+        <section id="message" class="letter-section hidden-element">
+            <div class="letter-container">
+                <h2 class="letter-heading">A Special Letter For You... 💌</h2>
+                
+                <div class="envelope-wrapper">
+                    <!-- The Interactive Envelope Animation Structure -->
+                    <div id="envelope" class="envelope">
+                        <div class="front flap"></div>
+                        <div class="front pocket"></div>
+                        
+                        <!-- The actual letter inside the envelope -->
+                        <div class="letter">
+                            <div class="letter-header">
+                                <h3 class="dear-melody">Dear Melody,</h3>
+                            </div>
+                            <div class="letter-body">
+                                <p class="letter-text">
+                                    I know things might be feeling a bit heavy right now, and I just wanted to do something out of the ordinary to cheer you up. 
+                                </p>
+                                <p class="letter-text">
+                                    You have this amazing energy that just draws people in. Your smile is literally magic, and seeing you sad makes my heart ache a little. 
+                                </p>
+                                <p class="letter-text">
+                                    I hope these little surprises, the music, and the pictures remind you of how wonderful you truly are. Always remember that you are appreciated, admired, and cared for. 
+                                </p>
+                                <p class="letter-text highlight-text">
+                                    Keep shining, because the world needs your light. And honestly... I kinda really like you. 😉
+                                </p>
+                            </div>
+                            <div class="letter-footer">
+                                <p class="yours">Yours,</p>
+                                <p class="sender-name">Shaikh Jubair</p>
+                            </div>
+                            
+                            <!-- Small decorative hearts inside the letter -->
+                            <div class="letter-decorations">
+                                <i class="fa-solid fa-heart tiny-heart th-1"></i>
+                                <i class="fa-solid fa-heart tiny-heart th-2"></i>
+                                <i class="fa-solid fa-heart tiny-heart th-3"></i>
+                            </div>
+                        </div>
+                        
+                        <!-- Heart seal on the envelope to open it -->
+                        <div class="hearts-seal" id="open-letter-btn">
+                            <div class="seal-circle">
+                                <i class="fa-solid fa-heart heartbeat-seal"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="envelope-instruction">
+                        <p class="instruction-text"><i class="fa-solid fa-hand-pointer tap-icon"></i> Tap the heart seal to open</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Animated floating letters background (M-E-L-O-D-Y) -->
+            <div class="floating-letters-bg">
+                <div class="bg-letter l-1">M</div>
+                <div class="bg-letter l-2">E</div>
+                <div class="bg-letter l-3">L</div>
+                <div class="bg-letter l-4">O</div>
+                <div class="bg-letter l-5">D</div>
+                <div class="bg-letter l-6">Y</div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 6: THE FINAL CHEER UP SURPRISE
+             ========================================== -->
+        <section id="final-surprise" class="surprise-section hidden-element">
+            <div class="surprise-container">
+                <div class="glow-box">
+                    <h2 class="surprise-title">One Last Thing...</h2>
+                    <p class="surprise-text">If you are still not smiling, I have one final magic trick up my sleeve!</p>
+                    
+                    <!-- Interactive Button for Full Screen Magic -->
+                    <div class="magic-button-wrapper">
+                        <button id="hug-btn" class="super-magic-btn">
+                            <span class="btn-front">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> Click For Magic
+                            </span>
+                        </button>
+                    </div>
+                    
+                    <!-- Hidden container that will explode with emojis via JS -->
+                    <div id="emoji-explosion-container" class="hidden-container"></div>
+                </div>
+            </div>
+
+            <!-- Beautiful decorative background elements for this section -->
+            <div class="bg-shape shape-1"></div>
+            <div class="bg-shape shape-2"></div>
+            <div class="bg-shape shape-3"></div>
+        </section>
+
+    </main> <!-- End of Main Container -->
+
+    <!-- ==========================================
+         FOOTER SECTION
+         ========================================== -->
+    <footer class="site-footer">
+        <!-- Top SVG for smooth transition to footer -->
+        <div class="footer-svg">
+            <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#ffb6c1" fill-opacity="0.3" d="M0,256L80,240C160,224,320,192,480,186.7C640,181,800,203,960,202.7C1120,203,1280,181,1360,170.7L1440,160L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z"></path>
+                <path fill="#ff69b4" fill-opacity="0.2" d="M0,192L80,208C160,224,320,256,480,245.3C640,235,800,181,960,165.3C1120,149,1280,171,1360,181.3L1440,192L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z"></path>
+            </svg>
+        </div>
+
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3 class="footer-title">Keep Smiling, Melody 🌸</h3>
+                <p class="footer-quote">"A smile is the prettiest thing you can wear."</p>
+            </div>
+
+            <div class="footer-heart">
+                <i class="fa-solid fa-heart beating-heart"></i>
+            </div>
+
+            <div class="footer-credit">
+                <p>Made with lots of care & a little bit of magic</p>
+                <p class="author-credit">by <strong>Shaikh Jubair</strong> &copy; 2026</p>
+            </div>
+        </div>
+
+        <!-- Floating bubbles in footer -->
+        <div class="footer-bubbles">
+            <div class="bubble b-1"></div>
+            <div class="bubble b-2"></div>
+            <div class="bubble b-3"></div>
+            <div class="bubble b-4"></div>
+            <div class="bubble b-5"></div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         JAVASCRIPT CONNECTIONS
+         ========================================== -->
+    <!-- SweetAlert library for beautiful popup alerts (Optional but great for surprises) -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+    <!-- Canvas Confetti library for the magic button explosion -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    
+    <!-- Custom JavaScript File (We will write this in the final steps) -->
+    <script src="script.js"></script>
+
+</body>
+</html>
